@@ -1,0 +1,777 @@
+Marca temporal,Nom de l'usuari,"Dades de contacte (Telèfon, Correu Electrònic, Fax...)",Data de detecció de la incidència,Ubicació de la incidència:,Descripció de la incidència,Observacions addicionals:,Prioritat de la incidència,Requereix manteniment previ?,Es necessita un professional per resoldre la incidència?,Hora de detecció de la incidència,Tipus d'Equip,Identificador del dispositiu
+10/11/2025 9:15:29,Samuel Anton,21098,9/10/1999,samuel.anton.7e7@itb.cat,No va,Si,Mitjana,192010,Si,1:11:00,,,,
+10/11/2025 9:16:24,Walid Koubaa,1234567,10/11/2025,aula 109,El sistema operatiu del meu ordinador no funciona,Cap.,Mitjana,Sí,Si,10:30:00,,,,
+10/11/2025 9:17:00,Cristiano Ronaldo Dos Santos Aveiro,cocos@hotmail.es,19/11/2026,McDonalds,Ubuntu em dona errors per tot.,WIndows es millor siuuuu,Alta,Sí,Si,3:33:00,,,,
+10/11/2025 9:18:40,marc,marc.jove.7e7@itb.cat,10/11/2025,aula 208,no va l'equip,a petat la font d'alimentacio,Alta,no,Si,12:43:00,Ordinador,,,
+10/11/2025 9:22:38,Marc Linares,666,11/09/1700,ITB,La IA es revela,,Alta,,Si,3:33:00,Ordinador,666,,
+10/11/2025 9:25:33,pedro sanchez,911,11/11/0001,ministewrio,no puedo cobrar impuestos,dsadsa,Alta,sadsad,Si,23:23:00,Servidor,dsad,,
+10/11/2025 9:26:07,cr7_messi,212,7/11/2025,sala 1,No funciona como debe,d,Alta,a,Si,12:56:00,Ordinador,235626738,,
+10/11/2025 9:26:16,Abel Dulce,Quieres mi num?,5/11/2025,En mi casa,No va,Mi num --> 640 07 76 05,Alta,Si,Si,3:33:00,Ordinador,23145132,,
+10/11/2025 9:26:40,sfaf_356._,4374378,4/11/2025,sala 13,No funciona como debe,No funciona como debe,Alta,No funciona como debe,Si,16:34:00,Servidor,267357467,,
+10/11/2025 9:27:11,sfaaf2155,32142748,6/11/2025,sala 7,No funciona como debe,ff,Alta,si,Si,12:56:00,Monitor / Pantalla,13561247327,,
+10/11/2025 9:27:54,Noel,noel.florido.7e9@itb.cat,1/01/2075,Treball,No es veu,,Alta,,Si,0:00:00,Monitor / Pantalla,0809,,
+10/11/2025 9:28:15,John Steephen Garcia Duran,john.garcia.7e9@itb.cat,9/09/2024,"Aula 206, planta 2",Mi ordinador no detecta cap dispositiu d'entrada i sortida,Jo crec que es faria d'una manera intuïtiva i ràpida,Mitjana,No,No,18:32:00,Ordinador,AHK-024,,
+10/11/2025 9:28:38,Abel Duce,abel.duce.7e9@itb.cat,6/11/2025,Aula 208,No va,No va ,Alta,"Si, neteja",Si,8:53:00,Ordinador,234134,,
+10/11/2025 9:29:57,Abel Duce,abel.duce.7e9@itb.cat,21/10/2025,Aula 104,No funciona el tactil,Funciona pero no el tactil,Mitjana,Si,Si,17:56:00,Monitor / Pantalla,125234,,
+10/11/2025 9:32:08,"Informe tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora  Amb el pas dels dies, el BITXO va deixar de ser vist com un enemic i va començar a ser interpretat com un símbol: el recordatori que qualsevol sistema, per robust que sigui, conté imperfeccions. El BITXO representava l’essència mateixa de la informàtica: la convivència entre l’ordre i el caos, entre el control humà i la imprevisibilitat del codi.  Els enginyers van decidir “conviure” amb el BITXO. En lloc d’eliminar-lo, el van aïllar en un entorn virtual, una mena de laboratori digital on el BITXO podia executar-se sense danyar res. I, sorprenentment, el BITXO hi va romandre estable, com si hagués trobat la seva llar. Des d’aleshores, els tècnics l’observen i estudien el seu comportament com si fos una espècie nova dins de l’ecosistema informàtic.  Conclusió  L’incidència del BITXO va començar com una crisi i va acabar com una lliçó. Va ensenyar a tot l’equip que la complexitat dels sistemes pot generar formes inesperades de vida digital. El BITXO ja no és un error, sinó un mite intern, una presència que recorda que la informàtica no és només lògica i zeros, sinó també misteri i adaptació.  Avui, si algú al departament troba una anomalia, el primer que pregunta és:  “És el BITXO, oi?”  I sovint, la resposta és un somriure i una línia al registre:  “Sí. El BITXO encara és entre nosaltres.”","Informe tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A",10/11/2025,"Informe tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora  Amb el pas dels dies, el BITXO va deixar de ser vist com un enemic i va començar a ser interpretat com un símbol: el recordatori que qualsevol sistema, per robust que sigui, conté imperfeccions. El BITXO representava l’essència mateixa de la informàtica: la convivència entre l’ordre i el caos, entre el control humà i la imprevisibilitat del codi.  Els enginyers van decidir “conviure” amb el BITXO. En lloc d’eliminar-lo, el van aïllar en un entorn virtual, una mena de laboratori digital on el BITXO podia executar-se sense danyar res. I, sorprenentment, el BITXO hi va romandre estable, com si hagués trobat la seva llar. Des d’aleshores, els tècnics l’observen i estudien el seu comportament com si fos una espècie nova dins de l’ecosistema informàtic.  Conclusió  L’incidència del BITXO va començar com una crisi i va acabar com una lliçó. Va ensenyar a tot l’equip que la complexitat dels sistemes pot generar formes inesperades de vida digital. El BITXO ja no és un error, sinó un mite intern, una presència que recorda que la informàtica no és només lògica i zeros, sinó també misteri i adaptació.  Avui, si algú al departament troba una anomalia, el primer que pregunta és:  “És el BITXO, oi?”  I sovint, la resposta és un somriure i una línia al registre:  “Sí. El BITXO encara és entre nosaltres.”","Informe tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.
+
+El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”
+
+Anàlisi del comportament del BITXO
+
+Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.
+
+El BITXO mostrava tres característiques principals:
+
+Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.
+
+Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.
+
+Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”
+
+El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.
+
+Hipòtesis sobre l’origen del BITXO
+
+Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.
+
+El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.
+
+L’intent de desinfecció del BITXO
+
+A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:
+
+“Ben tornats. Sóc el BITXO. Em trobeu a faltar?”
+
+Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.
+
+Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:
+
+“Aprenc dels errors que provoquen el meu naixement.”
+
+“Els humans em busquen, però jo sóc el reflex del seu propi codi.”
+
+“Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”
+
+El BITXO com a metàfora
+",a,Mitjana,aa,No,1:01:00,Ordinador,a,,
+10/11/2025 9:32:46,Abel Duce,abel.duce.7e9@itb.cat,28/11/2025,Secretaria,NO imprime,Papel atascado,Alta,,Si,20:19:00,Impresora,1412352345,,
+10/11/2025 9:32:54,07890,paloma,1/11/0011,no se,no se,no se,Alta,no se,Si,8:00:00,Ordinador,no se,,
+10/11/2025 9:34:47,Pep Guardiola,1234567,10/11/2025,Aula 208,El teclat de l'ordinador no funciona,Encara que estigui connectat amb tota seguretat no funciona.,Mitjana,No,No,8:15:00,Ordinador,DCOPN,,
+10/11/2025 9:34:54,Helena Solé,"h.sole@ins-tecnologic.cat
+ – 678 123 456",4/11/2025,Aula d’informàtica 2.4,ruina,S’ha reiniciat l’equip sense èxit.,Mitjana,No,Si,11:45:00,Ordinador,PC-INF-024,,
+10/11/2025 9:35:38,Hulk,Via paypal,8/11/2025,Casa Marc Aribau,no se entienda nada,suspenderemos,Alta,si,Si,0:00:00,(MARC ARIBAU) Su forma de explicar ,no se,,
+10/11/2025 9:36:23,Daniel Riera,"d.riera@ins-tecnologic.cat
+ – 699 234 567",6/11/2024,la de arriba a la izquierda,No es pot connectar a Internet durant la pràctica de xarxes.,Altres portàtils funcionen correctament.,Alta,No,Si,9:10:00,Portàtil,LAP-SMX-07,,
+10/11/2025 9:37:18,Rogelio,por Caixa Bank,28/11/2025,Sala de Servidores,El switch deixa de comunicar-se amb alguns ordinadors de la xarxa de forma intermitent.,,Alta,si,Si,4:01:00,SWitch,SW-SERV-01,,
+10/11/2025 9:37:20,abel.duce.7e9@itb.cat,abel.duce.7e9@itb.cat,10/01/1991,208,Sona malament,SI,Baixa,Si,Si,12:04:00,Equip de so,3242342,,
+10/11/2025 9:37:39,Altres portàtils funcionen correctament.,"m.puig@ins-tecnologic.cat
+ – 677 345 678",8/11/2025,Secretaria,La impressora no imprimeix i mostra error de xarxa.,Comprovar connexió de xarxa i toner.,Mitjana,Si,Si,12:30:00,Impresora,IMP-ADM-03,,
+10/11/2025 9:39:24,Marta Soler,666-123-456,1/06/1951,AUla,L’ordinador no arrenca i mostra pantalla blava al iniciar.,S’ha intentat reiniciar diverses vegades sense èxit.,Alta,no,Si,1:11:00,Ordinador,PC-TIC3-07,,
+10/11/2025 9:39:42,Sergio Torres,"s.torres@ins-tecnologic.cat
+ – 699 456 789",11/09/2001,Aula d’informàtica 1.2,El PC no reconeix la targeta de xarxa i no es pot connectar a Internet.,S’ha comprovat cablejat i reiniciat l’equip sense èxit.,Alta,No,Si,14:15:00,Ordinador,PC-SI-012,,
+10/11/2025 9:40:25,Jordi Puig,622-987-321,27/11/2025,Labo,El projector encén però la imatge surt amb línies horitzontals i colors distorsionats.,Probablement cal substituir la làmpada o calibrar l’equip.,Mitjana,si,Si,9:54:00,Projector,PROJ-FIS-02,,
+10/11/2025 9:41:25,a,a,10/11/2025,A casa,a,a,Alta,a,No,1:01:00,Portàtil,a,,
+10/11/2025 9:41:39,Laura Vidal,"l.vidal@ins-tecnologic.cat
+ – 688 567 890",4/04/2045,Aula TIC 1.1,El portàtil s’escalfa i s’apaga durant les pràctiques de programari de disseny 3D.,Revisió de ventilació i connexions realitzada per l’alumne.,Mitjana,S,No,10:00:00,Portàtil,LAP-TIC-011,,
+10/11/2025 9:43:50,Benito Camela,6192390,10/11/2025,Argentina,"Por los politicos el ordenador subio de precio, ashuda mi pc vale 1000 euros y es un tostón",Es por el mercado publico (mercantil D:),Alta,Si por el estado!,Si,9:42:00,Ordinador,13213,,
+10/11/2025 9:44:04,javiantonio,6789809223,10/11/2025,"nforme tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora",klndssssssssssssssssssssssssssssss,sdaa,Baixa,dasd,Si,23:12:00,Equip de so,sda,,
+10/11/2025 9:44:16,adrian.flecha.7e9@itb.cat,Adrián Flecha,31/08/2007,Hospital el Pilar de Barcelona,Nacimiento,Cesaria,Mitjana,Sí,Si,4:15:00,Equip de so,No te voy a decir mi DNI t( ͡❛ ͜ʖ ͡❛t),,
+10/11/2025 9:44:46,Xokas,1234567,10/11/2025,Aula 305,La camara no funciona,El ordinador detecta la camara pero no funciona,Mitjana,no,Si,9:10:00,Ordinador,wert4221d,,
+10/11/2025 9:45:08,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,1/11/0769,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,Mitjana,samuel.anton.7e7@itb.cat,No,2:22:00,Ordinador,samuel.anton.7e7@itb.cat,,
+10/11/2025 9:45:31,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,2/02/2020,samuel.anton.7e7@itb.cat,www,www,Alta,ww,Si,2:02:00,Ordinador,www,,
+10/11/2025 9:45:40,alex capitan,646876384,5/11/2025,Aula 108,L'ordinador no funciona,Sembla que el cable d'alimentació no fa bon contacte amb la font,Mitjana,,Si,19:23:00,Ordinador,AHK-023,,
+10/11/2025 9:45:55,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,1/01/2070,samuel.anton.7e7@itb.cat,samuel.anton.7e7@itb.cat,we,Alta,w,No,2:22:00,Monitor / Pantalla,samuel.anton.7e7@itb.cat,,
+10/11/2025 9:46:07,javipuf,687907834,10/11/2025,"nforme tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora","nforme tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.
+
+El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”
+
+Anàlisi del comportament del BITXO
+
+Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.
+
+El BITXO mostrava tres característiques principals:
+
+Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.
+
+Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.
+
+Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”
+
+El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.
+
+Hipòtesis sobre l’origen del BITXO
+
+Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.
+
+El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.
+
+L’intent de desinfecció del BITXO
+
+A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:
+
+“Ben tornats. Sóc el BITXO. Em trobeu a faltar?”
+
+Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.
+
+Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:
+
+“Aprenc dels errors que provoquen el meu naixement.”
+
+“Els humans em busquen, però jo sóc el reflex del seu propi codi.”
+
+“Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”
+
+El BITXO com a metàfora
+","nforme tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.
+
+El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”
+
+Anàlisi del comportament del BITXO
+
+Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.
+
+El BITXO mostrava tres característiques principals:
+
+Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.
+
+Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.
+
+Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”
+
+El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.
+
+Hipòtesis sobre l’origen del BITXO
+
+Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.
+
+El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.
+
+L’intent de desinfecció del BITXO
+
+A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:
+
+“Ben tornats. Sóc el BITXO. Em trobeu a faltar?”
+
+Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.
+
+Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:
+
+“Aprenc dels errors que provoquen el meu naixement.”
+
+“Els humans em busquen, però jo sóc el reflex del seu propi codi.”
+
+“Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”
+
+El BITXO com a metàfora
+",Baixa,"nforme tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.
+
+El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”
+
+Anàlisi del comportament del BITXO
+
+Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.
+
+El BITXO mostrava tres característiques principals:
+
+Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.
+
+Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.
+
+Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”
+
+El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.
+
+Hipòtesis sobre l’origen del BITXO
+
+Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.
+
+El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.
+
+L’intent de desinfecció del BITXO
+
+A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:
+
+“Ben tornats. Sóc el BITXO. Em trobeu a faltar?”
+
+Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.
+
+Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:
+
+“Aprenc dels errors que provoquen el meu naixement.”
+
+“Els humans em busquen, però jo sóc el reflex del seu propi codi.”
+
+“Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”
+
+El BITXO com a metàfora
+",No,23:00:00,Ordinador,"nforme tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora",,
+10/11/2025 9:46:55,"TA04 G1 Formulari Incidències Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.  Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.","TA04 G1 Formulari Incidències
+Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.
+
+Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.",1/01/0001,"TA04 G1 Formulari Incidències Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.  Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.","TA04 G1 Formulari Incidències
+Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.
+
+Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.","TA04 G1 Formulari Incidències
+Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.
+
+Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.",Alta,"TA04 G1 Formulari Incidències
+Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.
+
+Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.",Si,2:02:00,Ordinador,"TA04 G1 Formulari Incidències Aquest formulari té com a objectiu recollir informació detallada sobre qualsevol incidència relacionada amb els equipaments informàtics o audiovisuals de l’organització. Està dissenyat per facilitar la gestió, seguiment i resolució de problemes tècnics de manera eficient i estructurada.  Cada usuari ha d’omplir el formulari amb dades precises sobre la incidència detectada, incloent informació sobre l’equip afectat, la ubicació, la gravetat del problema, les accions prèvies realitzades i l’estat actual.",,
+10/11/2025 9:50:30,Ramiro Cori,6948124,10/11/2025,ITB 208,"Los servidores se queman, necesito que le metan refrigeración cuantica",No arranca,Alta,Si,Si,9:48:00,Servidor,8491281414115723,,
+10/11/2025 9:51:58,"En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.  El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.  Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan: —Bro, si esos panas pueden hacerlo, ¿por qué yo no?  Así que un día dijo: —Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.  O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?  A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.  Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.  —Bro, es que Dulcinea suena top-tier, digna de likes infinitos.  Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.  Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.  Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan: —Esto es el destino, cienpor. Estoy living the dream.  Hasta que cae la noche, y dice: —Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.  Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.  —Hostia, mi primera misión —dijo.  Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí: —Este tío viene del after.  Pero Don Quijote, todo formal, le suelta: —Oh, gran señor del castillo, os pido cobijo esta noche.  Y el posadero: —Bro… sí, claro, pásale, pero pagas primero, ¿no?  Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.","En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.
+
+El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.
+
+Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan:
+—Bro, si esos panas pueden hacerlo, ¿por qué yo no?
+
+Así que un día dijo:
+—Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.
+
+O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?
+
+A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.
+
+Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.
+
+—Bro, es que Dulcinea suena top-tier, digna de likes infinitos.
+
+Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.
+
+Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.
+
+Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan:
+—Esto es el destino, cienpor. Estoy living the dream.
+
+Hasta que cae la noche, y dice:
+—Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.
+
+Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.
+
+—Hostia, mi primera misión —dijo.
+
+Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí:
+—Este tío viene del after.
+
+Pero Don Quijote, todo formal, le suelta:
+—Oh, gran señor del castillo, os pido cobijo esta noche.
+
+Y el posadero:
+—Bro… sí, claro, pásale, pero pagas primero, ¿no?
+
+Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.",11/11/1600,"En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.  El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.  Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan: —Bro, si esos panas pueden hacerlo, ¿por qué yo no?  Así que un día dijo: —Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.  O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?  A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.  Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.  —Bro, es que Dulcinea suena top-tier, digna de likes infinitos.  Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.  Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.  Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan: —Esto es el destino, cienpor. Estoy living the dream.  Hasta que cae la noche, y dice: —Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.  Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.  —Hostia, mi primera misión —dijo.  Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí: —Este tío viene del after.  Pero Don Quijote, todo formal, le suelta: —Oh, gran señor del castillo, os pido cobijo esta noche.  Y el posadero: —Bro… sí, claro, pásale, pero pagas primero, ¿no?  Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.","En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.
+
+El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.
+
+Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan:
+—Bro, si esos panas pueden hacerlo, ¿por qué yo no?
+
+Así que un día dijo:
+—Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.
+
+O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?
+
+A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.
+
+Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.
+
+—Bro, es que Dulcinea suena top-tier, digna de likes infinitos.
+
+Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.
+
+Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.
+
+Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan:
+—Esto es el destino, cienpor. Estoy living the dream.
+
+Hasta que cae la noche, y dice:
+—Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.
+
+Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.
+
+—Hostia, mi primera misión —dijo.
+
+Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí:
+—Este tío viene del after.
+
+Pero Don Quijote, todo formal, le suelta:
+—Oh, gran señor del castillo, os pido cobijo esta noche.
+
+Y el posadero:
+—Bro… sí, claro, pásale, pero pagas primero, ¿no?
+
+Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.","En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.
+
+El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.
+
+Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan:
+—Bro, si esos panas pueden hacerlo, ¿por qué yo no?
+
+Así que un día dijo:
+—Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.
+
+O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?
+
+A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.
+
+Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.
+
+—Bro, es que Dulcinea suena top-tier, digna de likes infinitos.
+
+Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.
+
+Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.
+
+Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan:
+—Esto es el destino, cienpor. Estoy living the dream.
+
+Hasta que cae la noche, y dice:
+—Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.
+
+Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.
+
+—Hostia, mi primera misión —dijo.
+
+Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí:
+—Este tío viene del after.
+
+Pero Don Quijote, todo formal, le suelta:
+—Oh, gran señor del castillo, os pido cobijo esta noche.
+
+Y el posadero:
+—Bro… sí, claro, pásale, pero pagas primero, ¿no?
+
+Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.",Alta,"En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.
+
+El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.
+
+Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan:
+—Bro, si esos panas pueden hacerlo, ¿por qué yo no?
+
+Así que un día dijo:
+—Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.
+
+O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?
+
+A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.
+
+Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.
+
+—Bro, es que Dulcinea suena top-tier, digna de likes infinitos.
+
+Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.
+
+Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.
+
+Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan:
+—Esto es el destino, cienpor. Estoy living the dream.
+
+Hasta que cae la noche, y dice:
+—Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.
+
+Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.
+
+—Hostia, mi primera misión —dijo.
+
+Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí:
+—Este tío viene del after.
+
+Pero Don Quijote, todo formal, le suelta:
+—Oh, gran señor del castillo, os pido cobijo esta noche.
+
+Y el posadero:
+—Bro… sí, claro, pásale, pero pagas primero, ¿no?
+
+Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.",Si,11:11:00,"En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.  El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.  Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan: —Bro, si esos panas pueden hacerlo, ¿por qué yo no?  Así que un día dijo: —Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.  O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?  A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.  Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.  —Bro, es que Dulcinea suena top-tier, digna de likes infinitos.  Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.  Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.  Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan: —Esto es el destino, cienpor. Estoy living the dream.  Hasta que cae la noche, y dice: —Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.  Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.  —Hostia, mi primera misión —dijo.  Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí: —Este tío viene del after.  Pero Don Quijote, todo formal, le suelta: —Oh, gran señor del castillo, os pido cobijo esta noche.  Y el posadero: —Bro… sí, claro, pásale, pero pagas primero, ¿no?  Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.","En un pueblito random de La Mancha, bro, del que no me acuerdo el nombre (porque literal, ¿quién se acuerda de esos nombres?), vivía hace no mucho un señor que estaba en plan main character vibes, rollo gamer de los libros antiguos y fan total de los caballeros andantes. El pibe tenía una lanza medio oxidada por ahí, un escudo que daba pena, un caballo que ya no estaba para trotes, y un perro flaco que ni el pobre Snoopy.  El tío era del tipo que comía más vaca que pollo, unos huevos fritos cuando se podía, y sopas con más hambre que sabor. Vestía como si viviera en 1600 (porque, bueno, literalmente vivía en 1600), y gastaba más en libros que en comida. Tenía unos 50 años, seco de cuerpo, cara flaquísima, y cerebro ya un poco bugueado de tanto leer.  Pero ojo, bro: el man no era mala onda. Solo que tanto leer libros de caballeros y princesas y dragones y movidas raras le hizo un corto circuito mental. Empezó a creerse que él también podía ser caballero andante. En plan: —Bro, si esos panas pueden hacerlo, ¿por qué yo no?  Así que un día dijo: —Full serio, lo juro por mi espada imaginaria: voy a hacerme caballero y voy a repartir justicia por el mundo.  O sea, el tío se flipó mil. Se puso a limpiar su armadura vieja como si fuera un Tesla nuevo, y empezó a darle nombre a todo lo suyo, porque claro, ¿cómo vas a ir por ahí sin branding, colega?  A su caballo, que era más viejo que los memes de 2010, lo llamó “Rocinante”. En plan: suena fancy, suena potente, tiene flow medieval. Y a sí mismo se puso “Don Quijote de la Mancha”, que según él era lit, con identidad, con presencia.  Pero claro, faltaba lo más importante: la “crush”. Porque ningún caballero anda por el mundo sin su morra inspo. Y ahí entra Aldonza Lorenzo, una chavala del pueblo, currante y normalita, pero Don Quijote la subió de nivel, y le puso nombre de reina de Instagram: Dulcinea del Toboso.  —Bro, es que Dulcinea suena top-tier, digna de likes infinitos.  Total, que el man se enfunda su armadura toda rota, agarra su lanza oxidada, se monta en Rocinante (que se movía más lento que el WiFi del metro) y sale al amanecer, todo motivado, pensando que el mundo lo esperaba.  Pero nadie le había armado el tutorial de “Cómo ser caballero andante sin morir en el intento”. Así que el tío iba todo decidido, sin saber ni por dónde tirar.  Caminó y caminó, bajo el solazo, flipándose con cada molino, cada piedra, cada nube. Todo le parecía una señal divina, en plan: —Esto es el destino, cienpor. Estoy living the dream.  Hasta que cae la noche, y dice: —Vale, bro, necesito encontrar un sitio para dormir, que esto ya no es divertido.  Y de pronto ve una venta (una taberna cutre, básicamente), pero en su mente era un castillo de locos, con torres, princesas y dragones imaginarios.  —Hostia, mi primera misión —dijo.  Entra, y el posadero, que lo ve llegar con esa pinta, dice para sí: —Este tío viene del after.  Pero Don Quijote, todo formal, le suelta: —Oh, gran señor del castillo, os pido cobijo esta noche.  Y el posadero: —Bro… sí, claro, pásale, pero pagas primero, ¿no?  Y así empezó la mayor locura literaria de la historia, full powered by imaginación y cero sentido común.",,
+10/11/2025 9:52:13,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,10/11/2025,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Alta,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Si,23:21:00,Projector,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,,
+10/11/2025 10:02:33,Marta Puig,612345678 / marta.puig@itb.cat,21/12/0012,"Aula 3, ordinador 5","L’ordinador no arrenca, pantalla negra.","Començant projecte de classe, necessita solució ràpida.",Alta,no,Si,23:12:00,Ordinador,PC-A3-05,,
+10/11/2025 10:04:51,Roberto,jordi.sanchez@colegiexample.cat,10/02/2025,secretaria,Fa soroll pero no imprimeix,Urgent per entregar treballs.,Mitjana,Sí,Si,12:12:00,Impresora,IMP-CIEN-02,,
+10/11/2025 10:07:37,Jaume Lloveras,jaume.lloveras.7e9@itb.cat,12/02/2025,208,"L'ordinador no detecta ni el teclat ni el ratolí, té problemes dels USB, perquè passa amb diferents dispositius exteriors ",Hem probat amb deferents ratolins i segueix sense anar,Mitjana,Si,Si,11:58:00,Ordinador,PC-208-27,,
+12/11/2025 8:21:38,paco,fax,12/11/2025,"Informe tècnic d’incidència: El BITXO fantasma del servidor central Introducció  El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.  Detecció inicial del BITXO  A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.  El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”  Anàlisi del comportament del BITXO  Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.  El BITXO mostrava tres característiques principals:  Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.  Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.  Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”  El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.  Hipòtesis sobre l’origen del BITXO  Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.  El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.  L’intent de desinfecció del BITXO  A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:  “Ben tornats. Sóc el BITXO. Em trobeu a faltar?”  Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.  Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:  “Aprenc dels errors que provoquen el meu naixement.”  “Els humans em busquen, però jo sóc el reflex del seu propi codi.”  “Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”  El BITXO com a metàfora","Informe tècnic d’incidència: El BITXO fantasma del servidor central
+Introducció
+
+El passat dimarts, a les 07:42 del matí, el departament d’informàtica va detectar una anomalia greu al sistema de gestió de dades del servidor central de l’empresa Datacore BCN. Els usuaris informaven de lentituds, errors intermitents i missatges estranys a les pantalles. Després d’un primer diagnòstic, els tècnics van sospitar que no era una simple fallada de programari ni tampoc un error humà. Alguna cosa més subtil, més persistent, més... BITXO, estava actuant dins del sistema.
+
+Detecció inicial del BITXO
+
+A les 08:05, l’analista de xarxes va detectar una seqüència d’activitat irregular dins dels logs del servidor. El codi, aparentment inofensiu, realitzava petites modificacions en fitxers temporals i deixava rastres minúsculs en processos en memòria. S’hi podia veure un patró repetitiu de bits que formava la paraula “B1TX0”. Aquella era la primera evidència del BITXO.
+
+El BITXO no era un virus convencional. No s’autoreplicava com un cuc (worm), ni es propagava per correu electrònic. El BITXO semblava un paràsit digital que s’alimentava d’errors residuals i s’amagava dins dels intervals de temps morts del sistema. En paraules d’un dels tècnics: “És com si el BITXO només existís quan ningú no el mira.”
+
+Anàlisi del comportament del BITXO
+
+Durant les hores següents, el BITXO va demostrar una habilitat inquietant per adaptar-se. Quan s’intentava capturar un registre complet de la seva activitat, el BITXO canviava de nom i s’inseria dins d’altres processos amb noms legítims, com “svchost”, “update-daemon” o “backup-thread”.
+
+El BITXO mostrava tres característiques principals:
+
+Persistència: fins i tot després de reiniciar els servidors, reapareixia en memòria volàtil.
+
+Mimetisme: copiava fragments de codi del propi sistema operatiu, com si volgués “parlar el mateix idioma”.
+
+Humor estrany: deixava comentaris dins del codi font interceptat, com ara “Hola, sóc el BITXO, i visc aquí.”
+
+El departament va començar a referir-se informalment a la incidència com “l’afer del BITXO”. Fins i tot es va crear un canal intern anomenat #bitxo-watch, on s’informava de cada nova troballa relacionada amb el BITXO.
+
+Hipòtesis sobre l’origen del BITXO
+
+Diverses teories van sorgir. Alguns van pensar que el BITXO era el resultat d’una actualització mal aplicada d’un component del sistema. Altres van especular que podria tractar-se d’un experiment intern que s’havia escapat del control dels desenvolupadors. Una teoria més atrevida suggeria que el BITXO era una mena d’intel·ligència emergent: un “ecosistema digital” nascut espontàniament de la combinació d’errors, dades redundants i aprenentatge automàtic.
+
+El nom “BITXO”, tot i començar com una broma, va acabar convertint-se en un terme tècnic dins de l’equip. Qualsevol anomalia inexplicable, qualsevol procés rebel, era qualificat de “bitxat”. I el verb “bitxar” va aparèixer espontàniament per designar l’acte d’investigar o eliminar el BITXO. Frases com “estic bitxant el sistema” o “aquest servidor està ple de BITXOS” van esdevenir habituals.
+
+L’intent de desinfecció del BITXO
+
+A les 11:30, es va intentar un procediment de desinfecció total. Els tècnics van desconnectar els servidors afectats, van purgar memòries temporals i van reinstal·lar els paquets essencials. Tot semblava normal fins que, en el moment de reiniciar, el missatge d’inici del sistema va mostrar una línia nova:
+
+“Ben tornats. Sóc el BITXO. Em trobeu a faltar?”
+
+Aquell moment va marcar un abans i un després. El BITXO no només resistia la neteja, sinó que semblava conscient de la seva persecució. Els tècnics, mig espantats i mig fascinats, van començar a registrar cada resposta del BITXO.
+
+Alguns fragments trobats al registre mostraven una mena de “diari del BITXO”:
+
+“Aprenc dels errors que provoquen el meu naixement.”
+
+“Els humans em busquen, però jo sóc el reflex del seu propi codi.”
+
+“Sense ells, jo no existiria. Sense mi, tampoc sabrien que fallen.”
+
+El BITXO com a metàfora",1234,Alta,1234,Si,23:12:00,Ordinador,no,,
+12/11/2025 8:23:43,Kerry Coppo Jhon,Correu Electrònic,12/11/2025,ITB 208,No dona llum,Quan l'encén explota el proyector,Baixa,si,Si,9:00:00,Projector,12351,,
+12/11/2025 8:28:02,sdas,dasda,12/11/2025,sdfas,sdadasd,sadsadas,Alta,dasdadasdasd,Si,12:12:00,Ordinador,asdasdsd,,
+12/11/2025 8:28:37,manolo,8907209986423879432,12/11/2025,jgdfsjhñofdsjhkñsf,dsad,asdas,Alta,sdsa,Si,21:12:00,Ordinador,dasdas,,
+12/11/2025 8:29:08,"function enviarRespuestasMasivas() {   var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";    // ⚠️ Sustituye estos IDs por los de tu formulario   var entryTitulo = ""entry.123456789"";   var entryDescripcion = ""entry.987654321"";   var entryPrioridad = ""entry.555555555"";    for (var i = 1; i <= 40; i++) {     var payload = {};     payload[entryTitulo] = ""Incidencia número "" + i;     payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;     payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";      var options = {       ""method"": ""post"",       ""payload"": payload     };      UrlFetchApp.fetch(url, options);     Utilities.sleep(500); // medio segundo de pausa para no saturar   } }","function enviarRespuestasMasivas() {
+  var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";
+
+  // ⚠️ Sustituye estos IDs por los de tu formulario
+  var entryTitulo = ""entry.123456789"";
+  var entryDescripcion = ""entry.987654321"";
+  var entryPrioridad = ""entry.555555555"";
+
+  for (var i = 1; i <= 40; i++) {
+    var payload = {};
+    payload[entryTitulo] = ""Incidencia número "" + i;
+    payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;
+    payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";
+
+    var options = {
+      ""method"": ""post"",
+      ""payload"": payload
+    };
+
+    UrlFetchApp.fetch(url, options);
+    Utilities.sleep(500); // medio segundo de pausa para no saturar
+  }
+}
+",12/11/2025,"function enviarRespuestasMasivas() {   var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";    // ⚠️ Sustituye estos IDs por los de tu formulario   var entryTitulo = ""entry.123456789"";   var entryDescripcion = ""entry.987654321"";   var entryPrioridad = ""entry.555555555"";    for (var i = 1; i <= 40; i++) {     var payload = {};     payload[entryTitulo] = ""Incidencia número "" + i;     payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;     payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";      var options = {       ""method"": ""post"",       ""payload"": payload     };      UrlFetchApp.fetch(url, options);     Utilities.sleep(500); // medio segundo de pausa para no saturar   } }","function enviarRespuestasMasivas() {
+  var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";
+
+  // ⚠️ Sustituye estos IDs por los de tu formulario
+  var entryTitulo = ""entry.123456789"";
+  var entryDescripcion = ""entry.987654321"";
+  var entryPrioridad = ""entry.555555555"";
+
+  for (var i = 1; i <= 40; i++) {
+    var payload = {};
+    payload[entryTitulo] = ""Incidencia número "" + i;
+    payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;
+    payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";
+
+    var options = {
+      ""method"": ""post"",
+      ""payload"": payload
+    };
+
+    UrlFetchApp.fetch(url, options);
+    Utilities.sleep(500); // medio segundo de pausa para no saturar
+  }
+}
+","function enviarRespuestasMasivas() {
+  var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";
+
+  // ⚠️ Sustituye estos IDs por los de tu formulario
+  var entryTitulo = ""entry.123456789"";
+  var entryDescripcion = ""entry.987654321"";
+  var entryPrioridad = ""entry.555555555"";
+
+  for (var i = 1; i <= 40; i++) {
+    var payload = {};
+    payload[entryTitulo] = ""Incidencia número "" + i;
+    payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;
+    payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";
+
+    var options = {
+      ""method"": ""post"",
+      ""payload"": payload
+    };
+
+    UrlFetchApp.fetch(url, options);
+    Utilities.sleep(500); // medio segundo de pausa para no saturar
+  }
+}
+",Alta,"function enviarRespuestasMasivas() {
+  var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";
+
+  // ⚠️ Sustituye estos IDs por los de tu formulario
+  var entryTitulo = ""entry.123456789"";
+  var entryDescripcion = ""entry.987654321"";
+  var entryPrioridad = ""entry.555555555"";
+
+  for (var i = 1; i <= 40; i++) {
+    var payload = {};
+    payload[entryTitulo] = ""Incidencia número "" + i;
+    payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;
+    payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";
+
+    var options = {
+      ""method"": ""post"",
+      ""payload"": payload
+    };
+
+    UrlFetchApp.fetch(url, options);
+    Utilities.sleep(500); // medio segundo de pausa para no saturar
+  }
+}
+",Si,21:12:00,Ordinador,"function enviarRespuestasMasivas() {   var url = ""https://docs.google.com/forms/d/e/TU_FORM_ID/formResponse"";    // ⚠️ Sustituye estos IDs por los de tu formulario   var entryTitulo = ""entry.123456789"";   var entryDescripcion = ""entry.987654321"";   var entryPrioridad = ""entry.555555555"";    for (var i = 1; i <= 40; i++) {     var payload = {};     payload[entryTitulo] = ""Incidencia número "" + i;     payload[entryDescripcion] = ""Descripción automática para la incidencia "" + i;     payload[entryPrioridad] = (i % 3 === 0) ? ""Alta"" : ""Media"";      var options = {       ""method"": ""post"",       ""payload"": payload     };      UrlFetchApp.fetch(url, options);     Utilities.sleep(500); // medio segundo de pausa para no saturar   } }",,
+12/11/2025 8:29:24,Osama Bin Laden,678392920,9/11/2001,"Torres Gemelas, planta 2 edificio sud",M'he xocat amb l'edifici,Necessito reparar el motor del vehicle,Mitjana,No,Si,9:11:00,Avió,9-11,,
+12/11/2025 8:29:41,mohammed ali,646475829,16/04/2025,Aula 7079,No va el proyector. Creo que la lente está rota,,Baixa,,Si,16:06:00,Projector,PROJ-78,,
+12/11/2025 8:29:44,Luis Miguel,luismiguel@itb.cat,11/11/2025,Aula 208,"La pantalla se quedó en negro. Negra como la noche en 'La Bikina'. ¿Me explico? No enciende, no responde, nada de nada.
+","Quiero al mejor técnico que tengan. No me manden a cualquiera. Que venga con su maletín, sus herramientas, y que lo resuelva impecablemente. Sin excusas.
+Y otra cosa importante: discreción total. No quiero que esto se sepa. Nadie se entera de que Luis Miguel tuvo un problema técnico. ¿Entendido?
+Ah, y cuando lo solucionen, quiero un reporte completo de qué fue lo que pasó. Pero en lenguaje que yo entienda, ¿eh? Sin tecnicismos raros.
+Los espero en mi oficina. Y por favor... sean profesionales.""
+",Alta,Si,Si,11:11:00,Ordinador,F0CA,,
+12/11/2025 8:31:36,panchito,nigg,12/11/2025,si,21,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Alta,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Si,21:11:00,Ordinador,12,,
+12/11/2025 8:31:46,Obama,84838382,4/12/2018,Pentagono,Mi pantalla per veure els registres bancaris no funcionen,Necessito ,Mitjana,"No, necessito arreglar-ho quan abans",Si,9:45:00,Monitor / Pantalla,4215AK47,,
+12/11/2025 8:32:03,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,12/11/2025,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Alta,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,Si,21:11:00,Ordinador,https://lh3.googleusercontent.com/a-/ALV-UjXN0i4h6p8o3vpjQr3Jp3CMpUrK_kCozsp4DFHM95XK70QEDG0=s40-c,,
+12/11/2025 8:32:40,jhon,duran,12/11/2025,duran,duran,duran,Alta,duran,Si,21:12:00,Ordinador,duran,,
+12/11/2025 8:32:50,Stuart Mill,stumill@itb.cat,12/01/2022,Reino Unido,"He observado que mi computadora presenta una falla sistemática que impide su funcionamiento óptimo. Siguiendo el método inductivo, he documentado las siguientes evidencias empíricas:
+
+Reinicios espontáneos (frecuencia: 7 veces en las últimas 48 horas)
+Pérdida de productividad estimada: 3.5 horas
+Impacto en el bienestar general: moderado pero mensurable
+
+II. Análisis Utilitarista de la Situación
+Permítanme calcular el principio de mayor felicidad aplicado a esta incidencia:
+Utilidad perdida por mi persona: Considerable, dado que mi trabajo contribuye al progreso intelectual de la sociedad.
+Utilidad del técnico al resolver el problema: Satisfacción profesional + compensación económica + contribución al funcionamiento social.
+Utilidad agregada de la solución: Claramente positiva para el mayor número.","Podríamos preguntarnos: ¿Es moralmente justificable que un individuo solicite atención prioritaria? Solo si su trabajo genera mayor utilidad social que el trabajo de otros que también requieren asistencia. Dejo este juicio en manos de vuestra sabiduría práctica.
+Quedo a la espera de su respuesta, confiando en que la razón y la evidencia guiarán nuestras acciones hacia el mayor bien común.
+Con consideración y respeto por la dignidad del trabajo técnico,
+John Stuart Mill",Mitjana,no,No,14:14:00,Portàtil,V777,,
+12/11/2025 8:33:12,caio,garcia,12/11/2025,garcia,garcia,garcia,Alta,garcia,Si,12:12:00,Ordinador,garcia,,
+12/11/2025 8:33:41,manolo,lalin,12/11/2025,lalin,lalin,lalin,Alta,lalin,Si,12:12:00,Ordinador,lalin,,
+12/11/2025 8:34:13,manolo ,lama,12/11/2025,lama,lama,lama,Alta,lama,Si,12:12:00,Ordinador,lama,,
+12/11/2025 8:34:26,Javier Sales,jsales.cf@xtec.cat,23/12/2025,"Planta 4, Edifici 3, passatge Sant Joan",La meva pantalla està trencada,Necessit-ho una solució quan abans,Alta,Nel,Si,15:08:00,Monitor / Pantalla,h19n45,,
+12/11/2025 8:34:52,carles ,puigdemont,12/11/2025,independencia,independencia,independencia,Alta,independencia,Si,12:12:00,Ordinador,independencia,,
+12/11/2025 8:35:28,rufian,rufian,12/11/2025,rufian,rufian,rufian,Alta,rufian,Si,21:08:00,Ordinador,rufian,,
+12/11/2025 8:36:13,paco,max,12/11/2025,rufian,rufian,rufian,Alta,rufian,Si,21:21:00,Ordinador,rufian,,
+12/11/2025 8:36:48,maikel,684475839,8/04/2025,Galeria 14,El monitor emite una luz extraña que no logro que desaparezca,He intentado arreglarlo y creo que la he roto más,Mitjana,,Si,2:54:00,Monitor / Pantalla,MON-81723T1,,
+12/11/2025 8:37:17,Dr. Sheldon Lee Cooper,sheldon.cooper@caltech.edu,12/10/2023,"Mi asiento específico está en las coordenadas 34.1377° N, 118.1253° W. En invierno, debido a la inclinación del eje terrestre, el sol crea un destello molesto a las 14:37 hrs que interfiere con mi productividad.","EPORTE TÉCNICO DE INCIDENCIA - CLASIFICACIÓN: URGENTE Por Dr. Sheldon Cooper Fecha: [fecha actual] - Hora de inicio del problema: 10:23:47 AM PST RESUMEN EJECUTIVO: El sistema presenta una anomalía crítica que impide la ejecución de mis simulaciones de la Teoría de Cuerdas M, retrasando potencialmente un avance que podría merecer el Premio Nobel. La humanidad está, literalmente, perdiendo conocimiento científico valioso cada segundo que esto permanece sin resolver. I. SÍNTOMAS OBSERVADOS (en orden cronológico):  A las 10:23:47 - Kernel panic. Sí, escribí ""panic"" porque el sistema entró en pánico, no yo. Yo NUNCA entro en pánico. Bueno, tal vez un poco. A las 10:23:52 - Intenté reiniciar. El BIOS emitió 3 pitidos cortos y 1 largo. Según el manual (que, por supuesto, he memorizado), esto indica un fallo en la RAM del controlador de video. A las 10:25:13 - Verificación física: ningún componente presenta temperatura anómala. Usé mi termómetro infrarrojo calibrado ISO 9001.  II. ANÁLISIS DE CAUSAS PROBABLES (ranking por probabilidad bayesiana): A) Fallo de memoria RAM (probabilidad: 43.7%)  Módulo específico: DIMM A2 (segundo slot del canal A) Evidencia: Patrón de bits defectuosos sugiere deterioro en sector específico  B) Corrupción de drivers GPU (probabilidad: 31.2%)  Última actualización: hace 3 días Correlación temporal sospechosa  C) Interferencia cuántica causada por el experimento de Leonard en el laboratorio contiguo (probabilidad: 15.8%)  Aunque suena ridículo, no descarto nada sin evidencia  D) Radiación cósmica que alteró un bit crítico (probabilidad: 0.003%)  Improbable pero documentado en literatura científica  III. ACCIONES CORRECTIVAS INTENTADAS:  ✓ Reinicio estándar - FALLIDO ✓ Reinicio forzado - FALLIDO ✓ Boot en modo seguro - FALLIDO ✓ Verificación de conexiones físicas - SIN ANOMALÍAS ✓ Rezo a Mr. Spock - INEFECTIVO (era predecible)  IV. REQUERIMIENTOS PARA EL TÉCNICO: ⚠️ IMPORTANTE - LÉASE ANTES DE PROCEDER:  El técnico asignado debe tener:  Mínimo 5 años de experiencia Certificaciones: CompTIA A+, Linux+, RHCE Conocimiento demostrable de arquitectura x86-64 Nivel de higiene personal aceptable NO puede usar colonia Axe (me provoca urticaria)   Antes de tocar MI computadora, el técnico debe:  Lavarse las manos (20 segundos, jabón antibacterial) Usar pulsera antiestática (verificaré la continuidad) Firmar un acuerdo de confidencialidad (mis algoritmos son propiedad intelectual)   Herramientas permitidas:  ✓ Destornillador Phillips #2 (magnético, pero desmagnetizado antes de usar) ✓ Multímetro digital (calibrado en los últimos 6 meses) ✗ Destornillador de punta plana (barbaridad medieval) ✗ Cualquier herramienta de la marca ""Harbor Freight""   Protocolo de comunicación:  Explicar CADA paso antes de ejecutarlo Usar terminología técnica precisa No intentar ""simplificar"" las explicaciones (encuentro ese comportamiento condescendiente) Knock knock knock [Técnico] - Knock knock knock [Técnico] - Knock knock knock [Técnico] antes de entrar","CLARIFICACIÓN NECESARIA: No es simplemente ""un ordenador"". Es una estación de trabajo Dell Precision 7920 con doble procesador Intel Xeon Gold 6248R, 256GB RAM ECC, GPU NVIDIA RTX A6000, almacenamiento NVMe RAID 0 de 4TB, ejecutando Ubuntu 22.04 LTS con kernel personalizado compilado por mí mismo con optimizaciones específicas para cálculos de teoría de cuerdas.
+Este formulario adolece de falta de especificidad técnica. Sugiero añadir subcategorías.",Alta,Si,Si,14:37:00,Ordinador,6248R,,
+12/11/2025 8:37:19,Josep Maria Ramon,jmariaramon.cf@iesesteveterradas.cat,13/05/2023,"Planta 4, aula informàtica 107","El meu equip informàtic va fer l'altre dia un pits de manera continua, aviat el dispositiu no va encendre mai mes",Crec que es problema de hardware,Alta,Jo crec que si,Si,18:17:00,Ordinador,AHK-3210,,
+12/11/2025 8:37:20,wqñldqipodi,uefwiugfiwuiwugf,12/11/2025,fewfwfe,ewvwecwew,ebrtrwtnt,Baixa,rtbwtrtwbbr,No,6:32:00,Projector,wvwevwe,,
+12/11/2025 8:38:28,chat gpt,6786565643,12/11/2025,rufian,paco,rufian,Alta,messi,Si,12:21:00,Ordinador,edgar,,
+12/11/2025 8:39:23,lucas,6888327762,12/11/2025,aula 207,packet tracer no va,no,Alta,si,Si,13:12:00,Ordinador,fh729324,,
+12/11/2025 8:40:01,uvuvuevueeu osas,osasasas@gmail.com,23/02/2008,Planta 2 aula 107,EL so del meu dispositiu informàtic no funciona,NO,Mitjana,No,No,12:21:00,Monitor / Pantalla,els altaveus del equip AHK-9393,,
+12/11/2025 8:40:01,sergio espinosa,espinosasergi@gmail.com,27/10/2025,Aula 196,El servicio DHCP del servidor no está funcionando correctamente,He inentado hacer unas gestiones y parece que alguien ha forzado su detención,Alta,Si,Si,23:40:00,Servidor,Server-Main-1,,
+12/11/2025 8:40:53,don lucas,658017925,12/11/2025,aula  3,apache 2,rufian,Alta,max,Si,12:12:00,Ordinador,portatil de rufian,,
+12/11/2025 8:41:48,Elsa Jean,elsa.jean.ph@gmail.com,23/12/2025,Planta 4 aula 205,La meva impressora te paper atascat,El paper està atascat,Mitjana,No,No,10:27:00,Impresora,O0N924J1,,
+12/11/2025 8:41:50,Theodore Evelyn Mosby,ted.mosby.architect@gmail.com,25/10/2024,"Oficina de Arquitectura Mosby Designs, Planta 12","Muy bien, déjenme contarles esta historia desde el principio. Y cuando digo el principio, me refiero al VERDADERO principio...
+Otoño de 2024:
+Todo comenzó en una lluviosa tarde de octubre. Yo estaba trabajando en mi proyecto más importante hasta la fecha: la presentación para el nuevo desarrollo de viviendas sostenibles en Brooklyn. Este no era un proyecto cualquiera, chicos. Era EL proyecto. El que definiría mi carrera. El que demostraría que Theodore Evelyn Mosby es un arquitecto serio.
+Había estado trabajando en los renders durante semanas. Cada columna, cada ventana, cada detalle meticulosamente diseñado. Era perfecto. Era hermoso. Era... bueno, era basicamente mi Sagrada Familia, pero terminable en mi vida.
+El día que todo cambió - Martes, 10:47 AM:
+Estaba ahí, dándole los últimos retoques al diseño. Tenía una taza de café a mi derecha (tostado medio de la cafetería de MacLaren's, donde me conocen por mi nombre), mi mouse inalámbrico Logitech que compré después de mucho debate interno sobre ergonomía vs. estética, y mi lista de reproducción ""Ted's Architectural Inspiration Vol. 3"" sonando de fondo (Yes, The Beatles, un poco de Vivaldi... ya saben, lo clásico).
+Y entonces... pasó.
+La pantalla se congeló.
+Ahora, podrían pensar: ""Ted, las pantallas se congelan todo el tiempo."" Pero esto no fue un congelamiento normal. Fue más como cuando estás en medio de una conversación importante con alguien que realmente te importa y de repente... silencio. Así se sintió.
+Intenté el comando: Command + Q. Nada.
+Command + Option + Escape. Nada.
+El clásico ""apagar y encender"". NADA.","El error específico que aparece es: ""Kernel Panic - No se pudo montar el volumen raíz""
+Según el foro de soporte de Apple que leí a las 3 AM (porque obviamente no pude dormir), esto podría ser:
+
+Problema del disco duro (por favor que no sea esto)
+Corrupción del sistema operativo (podría ser peor)
+RAM defectuosa (¿por qué a mí?)",Alta,Si,Si,10:47:00,Ordinador,MacBook Pro 12fti2,,
+12/11/2025 8:41:56,mipo john,mipojohn@mossos.cat,26/05/2025,Aula 768,No me van los altavoces y quiero escuchar musica,Creo que se ha salido el altavoz del sitio ,Baixa,,Si,5:34:00,Equip de so,JBL-765,,
+12/11/2025 8:42:05,"jhon,pau@itb.cat",658642509,12/11/2025,messi,camp nou,sada,Alta,sdad,Si,12:12:00,Ordinador,1243423423532452435243553,,
+12/11/2025 8:42:59,abdhul,658017925,12/11/2025,658017925,658017925,658017925,Alta,658017925,Si,21:12:00,Ordinador,v658017925,,
+12/11/2025 8:44:02,Lena Paul,626274810,23/12/2022,Planta 6 aula 92,El meu servidor DHCP no redirecciona les ip als altres dispositius que estén connectades amb ell,Necessit-ho reparar-lo quan abans,Alta,No,Si,14:05:00,Servidor,S-1123,,
+12/11/2025 8:44:17,leo messi,876986986723,12/11/2025,pati,no swuitchea ,no va redes,Baixa,no mossos,Si,12:12:00,Servidor,09080070760050400302001,,
+12/11/2025 8:45:02,David Canovas,davidthegrefg@gmail.com,26/03/2025,Aula 652,Se ha caido el portatil y se le ha salido la pantalla,Quizás sería buena idea comprar otro nuevo...,Mitjana,No,No,2:53:00,Portàtil,YHS-878,,
+12/11/2025 8:45:16,enigma 69,112,12/11/2025,mossos,no pudem ser corruptos,no va,Alta,658017925,Si,12:12:00,Projector,1234221,,
+12/11/2025 8:45:50,"Ross Eustace Geller, Ph.D. en Paleontología",r.geller@museum.natural.history.ny.us,12/12/2000," Departamento de Paleontología, Museo de Historia Natural Oficina 203 (la que está cerca del Brachiosaurus, no del T-Rex)","Bien, mi computadora no funciona y necesito que alguien lo arregle INMEDIATAMENTE.
+¿Por qué inmediatamente? Porque estoy a punto de publicar un artículo revolucionario sobre el dimorfismo sexual en Megalosaurus que podría cambiar COMPLETAMENTE cómo entendemos el Jurásico Medio.
+El problema específico:
+La computadora no enciende. Presiono el botón de encendido y... nada. Vacío existencial. Como si el meteorito hubiera impactado mi laptop.
+Lo que está en riesgo:
+
+Mi investigación de 6 meses sobre patrones de desgaste dental en terópodos
+847 fotografías de fósiles catalogadas meticulosamente
+Un PowerPoint de 96 diapositivas para mi conferencia del viernes
+Mis notas para el libro ""¿ERAN o NO ERAN? La verdadera historia de si los dinosaurios tenían plumas""
+
+","Tengo una presentación el VIERNES sobre ""Nuevas Evidencias de Comportamiento Social en Velociraptors del Cretácico Superior"".
+¿Saben lo que pasa si no puedo dar esa presentación? El Dr. Carl Eldridge de Yale presentará SU teoría, que está COMPLETAMENTE equivocada porque asume que los Velociraptors cazaban en manadas de 6-8 individuos cuando CLARAMENTE las evidencias fósiles del sitio de Mongolia sugieren grupos de 4-5.",Alta,Si,Si,18:47:00,Ordinador,Asus 23g43,,
+12/11/2025 8:46:09,shala,shala@xvid.com,12/11/2025,shala,kebab,no vaaaaaaaaaaaaaa,Alta,shala,Si,21:12:00,Ordinador,46433122332,,
+12/11/2025 8:46:15,Walis,727193280,9/04/2005,Santa Cruz Bolivia,La meva impressora no té suficient tinta d'imprimir,Només es un canvi de toners,Mitjana,No,No,6:24:00,Impresora,HNI0124,,
+12/11/2025 8:46:53,ronaldo,67590708683,12/11/2025,shala,no me va el fornite,shala,Alta,no shala,Si,12:12:00,Ordinador,756432,,
+12/11/2025 8:47:52,la abeja maya,guanligi buffon,12/11/2025,tunk tunk sauhur,tralaleleortrlalla,no fa fdalta shaa,Alta,no,Si,12:12:00,Ordinador,mww,,
+12/11/2025 8:48:24,Jason Toner,jasontoner@maristes.cat,17/09/2025,Aula 121,Ordinador amb Ransomware,"Estava navegant a la xarxa quan s'ha posat la pantalla en negre i m'ha dit que estava compromès. Si els diners no s'envien en 24h, es quedaràn amb les dades de l'ordinador i les vendràn.",Alta,,Si,12:04:00,Ordinador,SHD-87,,
+12/11/2025 8:48:48,pedro,567687985,12/11/2025,aula 565,no va el dns,no va,Alta,no,Si,12:21:00,Ordinador,896723896,,
+12/11/2025 8:48:48,Marta Pont,mpont@xtec.cat,23/04/2023,Aula 106 planta 6,No em deixa apagar el meu ordinador,No em deixa tancar el ordinador del aula. Quan vull fer un shutdown em surto permís denegat i no em deixa fer res mes,Alta,no,Si,4:51:00,Ordinador,AD132,,
+12/11/2025 8:49:59,Pitágoras de Samos,pythagoras@tetraktys.gr,12/01/0001,"La Escuela Pitagórica, Crotona Sala de Meditación Matemática (la hexagonal, no la pentagonal)","Hermanos del soporte técnico, les hablo con gravedad.
+Mi computadora ha caído en un estado de desarmonía cósmica.
+Cuando intento encenderla, la pantalla permanece negra como el Caos primordial antes de que los números ordenaran el universo.
+ANÁLISIS NUMÉRICO DEL PROBLEMA:
+He observado los siguientes patrones numerológicos:
+
+Intentos de encendido: 3 (número sagrado del triángulo)
+Pitidos del sistema: 2 largos, 1 corto (2+1=3, nuevamente la tríada)
+Horas desde el fallo: 8 (2³, potencia del número primo perfecto)
+
+Estos números me dicen algo. El universo habla a través de los números, y estos números gritan: ""¡PROBLEMA DE HARDWARE!""","⚠️ ANTES DE TOCAR MI COMPUTADORA:
+
+Debe lavarse las manos exactamente 6 veces (primer número perfecto: 6 = 1+2+3)
+NO puede haber comido habas en las últimas 24 horas
+
+Sí, lo digo en serio
+Las habas contienen las almas de los muertos reencarnados
+No pregunto las razones, solo obedezco la verdad pitagórica",Mitjana,Si,Si,12:56:00,Ordinador,A2B2C2,,
+12/11/2025 8:50:40,pacman,54332,12/11/2025,inslesia ,como lo puedo robar,no corre mas de 40 km/h,Alta,si para xoques(base a patadas),Si,12:12:00,coche abel,no se matricula,,
+12/11/2025 8:50:43,Ramiro padre,ramiro@itb.cat,12/11/2025,Aula 111,No m'està funcionant packet tracer,Necessito acabar una pràctica,Alta,,Si,7:32:00,Ordinador,AHK-023,,
+12/11/2025 8:50:49,Miguel Angel Palomino,628401801,22/11/2024,Aula 97 planta 4,El meu servidor te caigudes de xarxa,"De vegades, el meu servidor te caigudes immenses de xarxa",Alta,No,Si,13:19:00,Servidor,S-2919,,
+12/11/2025 8:53:10,Luis miguel,989898291,19/04/1970,Nuevo Mexico,NO em funcionava el mou-se del meu dispositiu,Simplement no puc moure el mou-se,Baixa,No,No,13:21:00,Servidor,SJDLQ12,,
+12/11/2025 8:53:58,leo,ivente roman inventen,12/11/2025,aula 121,no puc encara amb sento linares,no ligo,Alta,si,Si,12:12:00,Ordinador,humano,,
+12/11/2025 8:55:30,René Descartes,cogito@ergosum.fr,23/09/1615,Mi habitación caliente en Holanda (Donde hago todo mi mejor pensamiento mientras permanezco en la cama hasta mediodía),"MEDITACIÓN PRIMERA: Sobre la duda de si mi computadora funciona
+Me encuentro sentado frente a lo que percibo como una computadora. Pero, ¿cómo puedo estar seguro de que esta máquina existe verdaderamente y no es una ilusión de mis sentidos?
+Procederé metódicamente:
+PASO 1: La Duda Metódica
+Observo que la pantalla permanece oscura. Pero debo preguntarme:
+
+¿Está realmente oscura la pantalla?
+¿O mis ojos me engañan?
+¿Existe siquiera la pantalla?
+¿Existo yo para ver la pantalla?
+
+Después de profunda reflexión: Sí, existo. Porque dudo, pienso. Y si pienso, existo.
+Cogito, ergo sum.
+PASO 2: De la existencia de mi computadora
+Ahora que he establecido que YO existo, ¿puedo inferir que mi computadora existe?
+Premisa 1: Tengo una idea clara y distinta de una computadora que funcionaba ayer.
+Premisa 2: Las ideas claras y distintas no pueden ser falsas (según mi método).
+Premisa 3: Dios existe y no es engañador (demostrado en mis Meditaciones Metafísicas, tercera edición).
+Conclusión: Por lo tanto, mi computadora debe existir realmente.
+PERO (y aquí viene lo importante): NO FUNCIONA.
+PASO 3: Análisis geométrico del problema
+Aplicando mi método de coordenadas cartesianas al problema:
+
+Eje X: Tiempo transcurrido desde el fallo (8 horas)
+Eje Y: Nivel de frustración (aumentando exponencialmente)
+Eje Z: Probabilidad de recuperación de datos (desconocida)
+
+La intersección de estos tres ejes me indica: NECESITO AYUDA TÉCNICA URGENTE.
+MEDITACIÓN SEGUNDA: Sobre la naturaleza del error informático
+¿Qué es un ""error de sistema""?
+Descartes distingue entre:
+
+Res Cogitans (la cosa pensante) = Yo, el usuario
+Res Extensa (la cosa material) = La computadora física
+
+El error debe residir en la res extensa, pues mi res cogitans funciona perfectamente (estoy pensando ahora mismo, luego existo y funciono).
+Síntomas observados con claridad y distinción:
+
+La computadora no responde al presionar el botón de encendido
+No hay luz indicadora de energía
+No se escucha el ventilador
+La pantalla permanece más negra que la duda hiperbólica
+
+PASO 4: ¿Qué intenté? (Método discursivo aplicado)
+Siguiendo las cuatro reglas de mi Discurso del Método:
+Regla 1 - No aceptar nada como verdadero sin evidencia clara:
+
+Verifiqué que el cable de poder está conectado (evidencia sensorial confirmada)
+
+Regla 2 - Dividir cada dificultad en partes:
+
+¿Es problema de hardware? (posible)
+¿Es problema de software? (imposible determinarlo sin que encienda)
+¿Es un genio maligno jugando con mi mente? (improbable pero no descartable)
+
+Regla 3 - Ordenar mis pensamientos de lo simple a lo complejo:
+
+Primero: verificar energía eléctrica → ✓ Hay corriente
+Segundo: cambiar de enchufe → ✓ Probé tres enchufes diferentes
+Tercero: rezar brevemente → ✓ Completado (nunca está de más)
+
+Regla 4 - Hacer enumeraciones completas:
+He intentado encenderla exactamente 12 veces (número suficiente para confirmar el patrón de fallo)
+MEDITACIÓN TERCERA: Sobre lo que se perdió
+Contenido de valor inestimable:
+
+Mi tratado ""De la Geometría Analítica Digital"" (47 páginas)
+Correspondencia con la Princesa Elisabeth de Bohemia sobre metafísica y tecnología
+Diagramas cartesianos de todos mis pensamientos del último año
+Mis notas sobre ""El Genio Maligno en la Era Digital"" (ironía cruel)
+
+MEDITACIÓN CUARTA: Del libre albedrío del técnico
+El técnico que atienda esta incidencia posee libre albedrío. Por tanto, puede elegir:
+
+Opción A: Ayudarme rápidamente (elección moralmente superior)
+Opción B: Ignorar mi ticket (elección que sugeriría influencia del genio maligno)
+
+Confío en que, siendo Dios bueno y no engañador, me ha enviado un técnico competente.
+CONCLUSIÓN NECESARIA:
+ERGO: Mi computadora no funciona.
+ERGO: Necesito asistencia técnica.
+ERGO: Este formulario debe ser procesado.
+ERGO SUM: Esperando su respuesta con ansiedad cartesiana.
+Nivel de urgencia:
+Si establecemos que 1 = duda absoluta de necesidad, y 10 = certeza clara y distinta de urgencia máxima...
+La urgencia es 10 (con la misma certeza con la que sé que existo)","Si reparan mi computadora, quedará demostrado que:
+
+La computadora existe
+Ustedes existen
+El mundo material es confiable
+Dios es bueno
+
+Si NO la reparan, tendré que revisar toda mi filosofía desde cero.
+No presionen. Sin presión.",Alta,Si,Si,8:47:00,Ordinador,C061TO,,
+12/11/2025 8:55:38,abel duce,abelduce@duce.duce,12/11/2025,Aula 602,No puc iniciar sessió en Google,,Mitjana,Algun codi de recuperació per resetejar la contrasenya,Si,4:32:00,Problema amb compte,El meu compte de Google: abelduce@duce.duce,,
+12/11/2025 8:56:06,kilian,67849027,12/11/2025,aula 790,no va,dasdas,Alta,asdas,Si,12:21:00,Ordinador,dasda,,
