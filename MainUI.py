@@ -6,6 +6,12 @@ TA04 - Llenguatge de Marques
 
 from src.Functions.ShowXML import *
 
+"""
+main_mostrar.py
+Programa principal per visualitzar incidències XML
+TA04 - Llenguatge de Marques
+"""
+
 
 def main():
     """
@@ -52,14 +58,19 @@ def main():
 
         elif opcio == '4':
             # Opció 4: Filtrar per tipus d'equip
-            tipus_equips = mostrar_menu_tipus_equip(root)
+            tipus_equips, hi_ha_altres = mostrar_menu_tipus_equip(root)
 
-            if tipus_equips:
+            if tipus_equips is not None:
                 sub_opcio = input(f"\n{Colors.BOLD}Tria tipus d'equip: {Colors.END}").strip()
 
                 try:
                     index = int(sub_opcio) - 1
-                    if 0 <= index < len(tipus_equips):
+
+                    # Si escull "Altres"
+                    if hi_ha_altres and index == len(tipus_equips):
+                        mostrar_altres_tipus_equip(root)
+                    # Si escull un tipus vàlid
+                    elif 0 <= index < len(tipus_equips):
                         mostrar_per_tipus_equip(root, tipus_equips[index])
                     else:
                         print(f"{Colors.RED}❌ Opció no vàlida{Colors.END}")

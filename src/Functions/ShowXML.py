@@ -147,30 +147,6 @@ def comptar_prioritats(root):
 
     return prioritats
 
-def mostrar_menu_tipus_equip(root, tipus_equips=None):
-    """
-    Mostra el menú de selecció de tipus d'equip
-
-    Args:
-        root: Element arrel del XML
-        tipus_equips: Llista opcional de tipus d'equip ja obtinguda
-
-    Returns:
-        list: Llista de tipus d'equip únics
-    """
-    if tipus_equips is None:
-        tipus_equips = set()
-        for inc in root.findall('incidencia'):
-            tipus = inc.find('tipus_equip').text or 'No especificat'
-            tipus_equips.add(tipus.strip())
-
-        tipus_equips = sorted(tipus_equips)
-
-    print(f"\n{Colors.BOLD}Filtre per tipus d'equip:{Colors.END}")
-    for i, tipus in enumerate(tipus_equips, start=1):
-        print(f"  {Colors.GREEN}[{i}]{Colors.END} {tipus}")
-
-    return tipus_equips
 
 def mostrar_resum(root):
     """
@@ -241,6 +217,187 @@ def mostrar_per_prioritat(root, prioritat_filtre):
         print(f"\n{Colors.YELLOW}⚠️  No s'han trobat incidències amb prioritat {prioritat_filtre}{Colors.END}")
     else:
         print(f"\n{Colors.GREEN}✅ S'han mostrat {trobades} incidències amb prioritat {prioritat_filtre}!{Colors.END}")
+
+
+def normalitzar_tipus_equip(tipus):
+    """
+    Normalitza el tipus d'equip per permetre variacions d'escriptura
+
+    Args:
+        tipus: String amb el tipus d'equip
+
+    Returns:
+        str: Tipus normalitzat o None si no coincideix
+    """
+    if not tipus:
+        return None
+
+    # Convertir a minúscules i eliminar espais
+    tipus_lower = tipus.lower().strip()
+
+    # Diccionari de normalització
+    normalitzacions = {
+        'ordinador': 'Ordinador',
+        'pc': 'Ordinador',
+        'computer': 'Ordinador',
+
+        'portàtil': 'Portàtil',
+        'portatil': 'Portàtil',
+        'portátil': 'Portàtil',
+        'laptop': 'Portàtil',
+
+        'impressora': 'Impressora',
+        'impresora': 'Impressora',
+        'printer': 'Impressora',
+
+        'servidor': 'Servidor',
+        'server': 'Servidor',
+
+        'monitor / pantalla': 'Monitor / Pantalla',
+        'monitor/pantalla': 'Monitor / Pantalla',
+        'monitor': 'Monitor / Pantalla',
+        'pantalla': 'Monitor / Pantalla',
+        'screen': 'Monitor / Pantalla',
+
+        'projector': 'Projector',
+        'proyector': 'Projector',
+
+        'equip de so': 'Equip de so',
+        'equip de só': 'Equip de so',
+        'equipo de sonido': 'Equip de so',
+        'altaveu': 'Equip de so',
+        'altavoz': 'Equip de so',
+        'audio': 'Equip de so'
+    }
+
+    return normalitzacions.get(tipus_lower, None)
+
+
+def obtenir_tipus_equips(root):
+    """
+    Obté tots els tipus d'equips únics de les incidències
+    Filtra només els tipus vàlids i agrupa la resta com 'Altres'
+    Normalitza variacions d'escriptura
+
+    Args:
+        root: Element arrel del XML
+
+    Returns:
+        tuple: (llista de tipus vàlids, si hi ha altres)
+    """
+    # Tipus d'equips vàlids
+    tipus_valids = [
+        'Ordinador',
+        'Portàtil',
+        'Impressora',
+        'Servidor',
+        'Monitor / Pantalla',
+        'Projector',
+        'Equip de so'
+    ]
+
+    incidencies = root.findall('incidencia')
+    tipus_trobats = set()
+    hi_ha_altres = False
+
+    for inc in incidencies:
+        tipus = inc.find('tipus_equip').text
+        if tipus and tipus.strip():
+            # Intentar normalitzar
+            tipus_normalitzat = normalitzar_tipus_equip(tipus)
+
+            if tipus_normalitzat:
+                tipus_trobats.add(tipus_normalitzat)
+            else:
+                hi_ha_altres = True
+
+    # Ordenar segons l'ordre dels tipus vàlids
+    tipus_ordenats = [t for t in tipus_valids if t in tipus_trobats]
+
+    return tipus_ordenats, hi_ha_altres
+
+
+def mostrar_menu_tipus_equip(root):
+    """
+    Mostra el menú de selecció de tipus d'equip
+
+    Args:
+        root: Element arrel del XML
+
+    Returns:
+        tuple: (llista de tipus, si hi ha altres) o (None, False) si error
+    """
+    tipus_equips, hi_ha_altres = obtenir_tipus_equips(root)
+
+    if not tipus_equips and not hi_ha_altres:
+        print(f"{Colors.RED}❌ No s'han trobat tipus d'equips{Colors.END}")
+        return None, False
+
+    print(f"\n{Colors.BOLD}Filtre per tipus d'equip:{Colors.END}")
+    for i, tipus in enumerate(tipus_equips, 1):
+        print(f"  {Colors.CYAN}[{i}]{Colors.END} {tipus}")
+
+    if hi_ha_altres:
+        print(f"  {Colors.YELLOW}[{len(tipus_equips) + 1}]{Colors.END} Altres")
+
+    return tipus_equips, hi_ha_altres
+
+
+def mostrar_per_tipus_equip(root, tipus_equip_filtre):
+    """
+    Mostra només les incidències d'un tipus d'equip específic
+    Utilitza normalització per acceptar variacions d'escriptura
+
+    Args:
+        root: Element arrel del XML
+        tipus_equip_filtre: Tipus d'equip a filtrar
+    """
+    incidencies = root.findall('incidencia')
+    trobades = 0
+
+    for inc in incidencies:
+        tipus = inc.find('tipus_equip').text or ''
+        tipus = tipus.strip()
+
+        # Normalitzar el tipus per comparar
+        tipus_normalitzat = normalitzar_tipus_equip(tipus)
+
+        if tipus_normalitzat == tipus_equip_filtre:
+            mostrar_incidencia(inc)
+            trobades += 1
+
+    if trobades == 0:
+        print(f"\n{Colors.YELLOW}⚠️  No s'han trobat incidències amb el tipus d'equip '{tipus_equip_filtre}'{Colors.END}")
+    else:
+        print(f"\n{Colors.GREEN}✅ S'han mostrat {trobades} incidències amb tipus d'equip '{tipus_equip_filtre}'!{Colors.END}")
+
+
+def mostrar_altres_tipus_equip(root):
+    """
+    Mostra les incidències amb tipus d'equip que no són vàlids
+    Utilitza normalització per classificar correctament
+
+    Args:
+        root: Element arrel del XML
+    """
+    incidencies = root.findall('incidencia')
+    trobades = 0
+
+    for inc in incidencies:
+        tipus = inc.find('tipus_equip').text or ''
+        tipus = tipus.strip()
+
+        # Si no es pot normalitzar, és "altres"
+        tipus_normalitzat = normalitzar_tipus_equip(tipus)
+
+        if tipus and not tipus_normalitzat:
+            mostrar_incidencia(inc)
+            trobades += 1
+
+    if trobades == 0:
+        print(f"\n{Colors.YELLOW}⚠️  No s'han trobat incidències amb altres tipus d'equips{Colors.END}")
+    else:
+        print(f"\n{Colors.GREEN}✅ S'han mostrat {trobades} incidències amb altres tipus d'equips!{Colors.END}")
 
 
 def mostrar_menu():
