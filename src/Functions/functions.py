@@ -17,7 +17,7 @@ def llegir_csv(fitxer_csv):
         fitxer_csv: Ruta del fitxer CSV d'entrada
 
     Returns:
-        list: Llista de diccionaris amb les incidències
+        list: Llista de diccionaris amb les incidènciees
     """
     incidencies = []
 

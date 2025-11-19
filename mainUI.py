@@ -1,17 +1,10 @@
 """
 main_mostrar.py
-Programa principal per visualitzar incidències XML
+Programa principal per visualitzar incidències XML amb percentatges
 TA04 - Llenguatge de Marques
 """
-
-from src.Functions.ShowXML import *
-
-"""
-main_mostrar.py
-Programa principal per visualitzar incidències XML
-TA04 - Llenguatge de Marques
-"""
-
+import sys
+from src.Functions.show_xml import *
 
 def main():
     """
@@ -19,7 +12,7 @@ def main():
     """
     fitxer_xml = "src/files/incidencies.xml"
 
-    # Mostrar capçalera
+    # Mostrar capçaleraa
     mostrar_capçalera()
 
     # Llegir XML
@@ -58,9 +51,12 @@ def main():
 
         elif opcio == '4':
             # Opció 4: Filtrar per tipus d'equip
-            tipus_equips, hi_ha_altres = mostrar_menu_tipus_equip(root)
+            try:
+                tipus_equips, hi_ha_altres, altres_count = mostrar_menu_tipus_equip(root)
 
-            if tipus_equips is not None:
+                if tipus_equips is None:
+                    continue
+
                 sub_opcio = input(f"\n{Colors.BOLD}Tria tipus d'equip: {Colors.END}").strip()
 
                 try:
@@ -74,8 +70,11 @@ def main():
                         mostrar_per_tipus_equip(root, tipus_equips[index])
                     else:
                         print(f"{Colors.RED}❌ Opció no vàlida{Colors.END}")
+
                 except ValueError:
                     print(f"{Colors.RED}❌ Has d'introduir un número{Colors.END}")
+            except Exception as e:
+                print(f"{Colors.RED}❌ Error: {str(e)}{Colors.END}")
 
         elif opcio == '0':
             # Opció 0: Sortir
@@ -85,6 +84,13 @@ def main():
         else:
             print(f"\n{Colors.RED}❌ Opció no vàlida{Colors.END}")
 
-
+# Capturar tots els errors i mostrar missatge personalitzat
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        print(f"\n{Colors.YELLOW}👋 Programa interromput per l'usuari{Colors.END}")
+        sys.exit(0)
+    except Exception as e:
+        print(f"{Colors.RED}❌ Error inesperat: {str(e)}{Colors.END}")
+        sys.exit(1)
